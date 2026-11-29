@@ -87,8 +87,8 @@ Note: Required Python packages are installed through the notebook's setup cell.
 Market-Regime-Prediction/
 │
 ├── Market_Regime_Collab_corrected(1).ipynb
-├── README.md
-└── MarketRegime_ICMSCI_submission_new (4).pdf
+├── MarketRegime_ICMSCI_submission_new (4).pdf
+└── README.md
 ```
 
 ## 9. Future Enhancements
