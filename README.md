@@ -88,7 +88,7 @@ Market-Regime-Prediction/
 │
 ├── Market_Regime_Collab_corrected(1).ipynb
 ├── README.md
-└── research_paper.pdf
+└── MarketRegime_ICMSCI_submission_new (4).pdf
 ```
 
 ## 9. Future Enhancements
